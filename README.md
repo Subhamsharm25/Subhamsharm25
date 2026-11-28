@@ -30,6 +30,7 @@ Track: **A** DevOps/cloud · **B** research study · **C** core systems.
 
 | Date | Repo | Track | Problem |
 |---|---|---|---|
+| 2026-11-28 | [consistent-hashring](https://github.com/Subhamsharm25/consistent-hashring) | C | When a server joins or leaves, `hash % N` reshuffles ~90% of keys; this ring moves only 8.75% (measured, ~10x less) — virtual nodes, weights, replicas, property-tested, benchmarked |
 | 2026-11-28 | [wal-lite](https://github.com/Subhamsharm25/wal-lite) | C | A write-ahead log that survives torn writes — crash recovery property-tested at every possible byte offset, benchmarked fsync policies |
 | 2026-11-26 | [cartsense](https://github.com/Subhamsharm25/cartsense) | app | Blinkit-style quick-commerce demo whose "human sense" engine predicts what you need before you search — every suggestion with a plain-language reason |
 | 2026-11-26 | [retry-storm-lab](https://github.com/Subhamsharm25/retry-storm-lab) | B | When do client retries turn a short server brownout into an outage that never ends? Backoff, jitter, retry budgets and LIFO shedding compared in simulation |
