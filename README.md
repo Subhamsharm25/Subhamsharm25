@@ -30,6 +30,7 @@ Track: **A** DevOps/cloud · **B** research study · **C** core systems.
 
 | Date | Repo | Track | Problem |
 |---|---|---|---|
+| 2026-11-29 | [sketch-lab](https://github.com/Subhamsharm25/sketch-lab) | B | How much accuracy do you trade for memory when you sketch a huge stream instead of counting it exactly? Count-Min Sketch and HyperLogLog measured against exact baselines — error ~1/width (never underestimates), heavy hitters recovered, `eps*N` bound held for 100% of items, HLL error tracks `1.04/sqrt(m)`; every number reproduced in CI |
 | 2026-11-28 | [consistent-hashring](https://github.com/Subhamsharm25/consistent-hashring) | C | When a server joins or leaves, `hash % N` reshuffles ~90% of keys; this ring moves only 8.75% (measured, ~10x less) — virtual nodes, weights, replicas, property-tested, benchmarked |
 | 2026-11-28 | [wal-lite](https://github.com/Subhamsharm25/wal-lite) | C | A write-ahead log that survives torn writes — crash recovery property-tested at every possible byte offset, benchmarked fsync policies |
 | 2026-11-26 | [cartsense](https://github.com/Subhamsharm25/cartsense) | app | Blinkit-style quick-commerce demo whose "human sense" engine predicts what you need before you search — every suggestion with a plain-language reason |
